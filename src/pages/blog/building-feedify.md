@@ -12,7 +12,7 @@ tags:
   - postgresql
 ogImage: "assets/feedify-og-image.png"
 description: "Learn how to build a modern RSS reader using Go, React, and PostgreSQL."
-liveUrl: https://feedify.app
+liveUrl: ""
 time: 4
 ---
 
@@ -96,7 +96,7 @@ This ensures seamless and secure transactions while keeping the implementation s
 - **TanStack Query** simplifies API calls and caching.
 - **Stripe** handles payments securely and efficiently.
 
-Feedify is built to be fast, reliable, and enjoyable for both end-users and developers. If you’re interested, check it out at [feedify.app](https://feedify.app) and let me know what you think!
+Feedify was built to be fast, reliable, and enjoyable for both end-users and developers. The project has since been discontinued, but the approach described here still holds up.
 
 ---
 

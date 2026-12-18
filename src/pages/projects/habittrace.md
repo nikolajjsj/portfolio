@@ -10,7 +10,7 @@ tags:
   - swift
   - swiftui
 description: Habit tracking app made with Swift
-liveUrl: https://apps.apple.com/us/app/habittrace/id6739466005
+status: discontinued
 ---
 
 Application i built using Swift & SwiftUI.

@@ -10,10 +10,10 @@ tags:
   - flutter
   - dart
 description: Functional and beautiful chess timer
-liveUrl: https://apps.apple.com/us/app/chess-clock-timer/id1546595452
+liveUrl: https://play.google.com/store/apps/details?id=com.nikolajjsj.chessclock
+status: released
 ---
 
 Application i built using Flutter & Dart, to create a nice little utility app for timing chess games.
 
 [Android](https://play.google.com/store/apps/details?id=com.nikolajjsj.chessclock)
-[Apple](https://apps.apple.com/us/app/chess-clock-timer/id1546595452)

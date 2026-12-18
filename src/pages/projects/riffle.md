@@ -11,6 +11,8 @@ tags:
   - swiftui
   - rss
 description: An RSS reader for iPhone, iPad and Mac that syncs with your own server and reads offline
+status: released
+liveUrl: https://apps.apple.com/us/app/riffle-rss-reader/id6811393424
 ---
 
 Riffle reads your feeds on iPhone, iPad and Mac. It syncs with FreshRSS, Miniflux, Fever and Feedbin — or with nothing at all, fetching feeds on the device itself — and it is built for the train, where the signal is gone and the reading is not.

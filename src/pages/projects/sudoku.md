@@ -12,6 +12,8 @@ tags:
   - vision
   - foundation-models
 description: A sudoku that explains every move — graded by the techniques a puzzle actually needs, with hints that name the argument instead of filling in the answer
+status: released
+liveUrl: https://apps.apple.com/us/app/sudoku-play-sudoku/id6804215041
 ---
 
 Most sudoku apps give you a grid and a hint button that fills in a square. This one tells you *why*: which technique applies, where it sits on the board, and how the argument works. Then it gets out of the way.

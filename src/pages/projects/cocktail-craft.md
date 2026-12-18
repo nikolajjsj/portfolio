@@ -10,7 +10,8 @@ tags:
   - swift
   - swiftui
 description: Cocktail app made with Swift
-liveUrl: https://apps.apple.com/us/app/imbibe/id1664128517
+liveUrl: https://apps.apple.com/us/app/cocktail-craft/id1664128517
+status: released
 ---
 
 Application i built using Swift & SwiftUI.

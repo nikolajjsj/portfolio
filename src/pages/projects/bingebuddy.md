@@ -10,9 +10,10 @@ tags:
   - swift
   - swiftui
 description: See information regarding Films & TV Shows in one place, and keep track of what you're watching.
-liveUrl: https://apps.apple.com/dk/app/bingebuddy/id6739755962
+liveUrl: https://apps.apple.com/us/app/bingebuddy-film-tracker/id6475807089
+status: released
 ---
 
 Application i built using Swift & SwiftUI.
 
-[Apple]()
+[Apple](https://apps.apple.com/us/app/bingebuddy-film-tracker/id6475807089)

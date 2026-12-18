@@ -11,6 +11,7 @@ tags:
   - swiftui
 ogImage: ""
 description: Companion app for Moonstone, the fantasy skirmish game — card compendium, troupe builder & live game tracker
+status: in-development
 ---
 
 Application i built using Swift & SwiftUI.

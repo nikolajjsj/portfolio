@@ -11,6 +11,7 @@ tags:
   - swiftui
 description: Save links effortlessly. View them later, from anywhere, on all your devices!
 liveUrl: https://apps.apple.com/us/app/saved-links/id6470841531
+status: released
 ---
 
 Save links effortlessly. View them later, from anywhere, on all your devices!

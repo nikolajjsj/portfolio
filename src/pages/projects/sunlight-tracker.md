@@ -11,6 +11,7 @@ tags:
   - swiftui
 description: Track the sun positions and phases
 liveUrl: https://apps.apple.com/us/app/sunlight-tracker/id6446822950
+status: released
 ---
 
 Application i built using Swift & SwiftUI.

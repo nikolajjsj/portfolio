@@ -14,6 +14,7 @@ tags:
   - foundation-models
 ogImage: assets/hugi-og.jpg
 description: A running coach for iPhone and Apple Watch that builds training plans from a first 5K to a first 100 miles, adapts them to the runs you actually do, and puts every workout in the Workout app
+status: in-development
 ---
 
 Hugi plans your training for a race, from a first 5K to a 100-mile ultra. It reads what you actually ran from Apple Health, suggests changes when life gets in the way, and puts the next two weeks of structured workouts straight into the Workout app on your Apple Watch.

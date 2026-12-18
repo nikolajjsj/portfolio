@@ -7,6 +7,8 @@ import { GLOBAL } from "../../lib/variables";
 import { resolveOgImage } from "../../lib/og";
 
 const ogImage = resolveOgImage();
+const activeProjects = projects.filter((p) => p.status !== "discontinued");
+const archivedProjects = projects.filter((p) => p.status === "discontinued");
 ---
 
 <Layout>
@@ -40,7 +42,7 @@ const ogImage = resolveOgImage();
     </div>
     <ul>
       {
-        projects.map((project) => (
+        activeProjects.map((project) => (
           <li>
             <ProjectSnippet
               title={project.title}
@@ -49,10 +51,36 @@ const ogImage = resolveOgImage();
               githubUrl={project.githubUrl}
               liveUrl={project.liveUrl}
               tags={project.tags ?? []}
+              status={project.status}
             />
           </li>
         ))
       }
     </ul>
+    {
+      archivedProjects.length > 0 && (
+        <>
+          <h2 class="font-display text-2xl sm:text-3xl leading-loose pt-8 pb-2">Archive</h2>
+          <p class="zag-text zag-transition pb-8">
+            Projects that are no longer maintained or available.
+          </p>
+          <ul>
+            {archivedProjects.map((project) => (
+              <li>
+                <ProjectSnippet
+                  title={project.title}
+                  description={project.description}
+                  url={project.slug}
+                  githubUrl={project.githubUrl}
+                  liveUrl={project.liveUrl}
+                  tags={project.tags ?? []}
+                  status={project.status}
+                />
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
   </Section>
 </Layout>

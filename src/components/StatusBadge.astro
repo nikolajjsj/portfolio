@@ -1,0 +1,15 @@
+---
+import { PROJECT_STATUS_LABELS, type ProjectStatus } from "../lib/types";
+
+type Props = { status?: ProjectStatus };
+
+const { status } = Astro.props;
+---
+
+{
+  status ? (
+    <span class="zag-text zag-transition border border-current px-2 py-0.5 text-xs font-semibold uppercase tracking-wide opacity-70">
+      {PROJECT_STATUS_LABELS[status]}
+    </span>
+  ) : null
+}

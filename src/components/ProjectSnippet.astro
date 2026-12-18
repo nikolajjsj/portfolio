@@ -1,5 +1,7 @@
 ---
 import Anchor from "./common/Anchor.astro";
+import StatusBadge from "./StatusBadge.astro";
+import type { ProjectStatus } from "../lib/types";
 
 export type Props = {
   title: string;
@@ -8,16 +10,20 @@ export type Props = {
   githubUrl?: string;
   liveUrl?: string;
   tags: string[];
+  status?: ProjectStatus;
 };
 
-const { title, description, url, githubUrl, liveUrl, tags } = Astro.props;
+const { title, description, url, githubUrl, liveUrl, tags, status } = Astro.props;
 ---
 
 <div class="flex flex-col gap-3 pb-8">
   <div class="flex flex-col gap-3 sm:flex-row sm:justify-between">
-    <Anchor url={url} class="text-xl">
-      {title}
-    </Anchor>
+    <div class="flex items-center gap-3">
+      <Anchor url={url} class="text-xl">
+        {title}
+      </Anchor>
+      <StatusBadge status={status} />
+    </div>
     <div class="flex gap-2">
       {
         githubUrl ? (
