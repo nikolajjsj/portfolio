@@ -41,7 +41,7 @@ Let’s go through the setup process for using PostgreSQL with SQLC in a Go appl
 Ensure you have PostgreSQL installed.
 
 ### **2️⃣ Create a Sample Database**
-We’ll create a simple database for managing **feeds** (useful for an RSS reader like [Feedify](https://feedify.app)).
+We’ll create a simple database for managing **feeds** (useful for an RSS reader like Feedify).
 ```sql
 CREATE DATABASE feedify;
 ```

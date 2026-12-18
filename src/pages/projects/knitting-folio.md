@@ -13,6 +13,7 @@ tags:
   - watchos
 liveUrl: https://apps.apple.com/us/app/knitting-folio/id1668641290
 description: A knitting journal for iPhone and Apple Watch — projects, yarn and needles in one place, and a row counter you can tap without putting the needles down
+status: released
 ---
 
 Knitting Folio keeps a knitter's projects together: the yarn, the needle size, the garment size, the pattern notes, a photo, and as many counters as the pattern needs — rows, rounds, cable repeats, decreases. Projects sit "on the needles" until they are finished, and then move to a shelf of their own.

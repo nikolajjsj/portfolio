@@ -11,6 +11,7 @@ tags:
   - swiftui
   - ios
 description: A daily puzzle games app for iOS with 10 logic games, built with Swift & SwiftUI
+status: in-development
 ---
 
 Puzzly is a collection of bite-sized daily logic puzzles for iPhone and iPad, built with Swift & SwiftUI.

@@ -16,7 +16,7 @@ time: 8
 
 # How I Implemented Stripe Payments in My Go-based RSS Reader App  
 
-I've implemented Stripe multiple times across different projects, and I recently integrated it into my RSS reader app, [Feedify](https://feedify.app). I generally like Stripe and wouldn't want to add payments to my app without it. But still, it takes me some time to set up every single time I have to do it.  
+I've implemented Stripe multiple times across different projects, and I recently integrated it into my RSS reader app, Feedify. I generally like Stripe and wouldn't want to add payments to my app without it. But still, it takes me some time to set up every single time I have to do it.  
 
 However, I've developed a reliable approach that works well with Go backends, and this is what I want to write about today.  
 

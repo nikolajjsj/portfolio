@@ -15,7 +15,7 @@ time: 10
 
 # Building Seamless API Integrations in Go: Lessons from Feedify
 
-As developers, we often find ourselves creating applications that need to talk to other services. The ability to integrate with third-party tools can transform a good product into an essential one by fitting into users' existing workflows. In this article, I'll share how I approached building API integrations for [Feedify](https://feedify.app), my RSS reader application, and provide some practical guidance for implementing your own integrations in Go.
+As developers, we often find ourselves creating applications that need to talk to other services. The ability to integrate with third-party tools can transform a good product into an essential one by fitting into users' existing workflows. In this article, I'll share how I approached building API integrations for Feedify, my RSS reader application, and provide some practical guidance for implementing your own integrations in Go.
 
 ## Why Integrations Matter
 
@@ -211,7 +211,7 @@ I'm also working on additional integrations based on user feedback. Building the
 
 Integrations transform standalone applications into components of a larger workflow ecosystem. With Go's strong HTTP client support and clean error handling, implementing robust integrations is straightforward and rewarding.
 
-If you're building an API or application in Go, I hope these patterns and lessons help you create integrations that delight your users. And if you're an RSS enthusiast, check out [Feedify](https://feedify.app) to see these integrations in action!
+If you're building an API or application in Go, I hope these patterns and lessons help you create integrations that delight your users.
 
 ---
 

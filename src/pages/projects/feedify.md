@@ -4,21 +4,16 @@ author: Nikolaj Jensen
 datetime: 2025-03-01T20:22:00Z
 title: Feedify
 slug: feedify
-featured: true
+featured: false
 draft: false
-link: https://feedify.app
-liveUrl: https://feedify.app
 tags:
   - go
   - react
   - web
 description: RSS feed reader written in Go + React
+status: discontinued
 ---
 
 RSS feed reader
 
-https://Feedify.app is a simple RSS feed reader written in Go, using the Chi web framework.
-
-
-[Web](https://feedify.app)
-```
+Feedify was a simple RSS feed reader written in Go, using the Chi web framework.

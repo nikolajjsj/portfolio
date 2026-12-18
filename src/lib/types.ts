@@ -1,3 +1,16 @@
+export type ProjectStatus =
+  | "released"
+  | "beta"
+  | "in-development"
+  | "discontinued";
+
+export const PROJECT_STATUS_LABELS: Record<ProjectStatus, string> = {
+  released: "Released",
+  beta: "Beta",
+  "in-development": "In development",
+  discontinued: "Discontinued",
+};
+
 export type ProjectFrontmatter = {
   /**
    * The title of the project
@@ -34,6 +47,11 @@ export type ProjectFrontmatter = {
    * Whether the project should be featured on the homepage
    */
   featured?: boolean;
+
+  /**
+   * Lifecycle status; discontinued projects are listed under the archive
+   */
+  status?: ProjectStatus;
 
   /**
    * The date the project was created or started in W3C format

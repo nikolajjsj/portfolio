@@ -48,6 +48,10 @@ const projects = defineCollection({
     ogImage: z.string().optional(),
     liveUrl: z.string().optional(),
     githubUrl: z.string().optional(),
+    /** Lifecycle label shown on cards. Discontinued projects go to the archive. */
+    status: z
+      .enum(["released", "beta", "in-development", "discontinued"])
+      .optional(),
   }),
 });
 

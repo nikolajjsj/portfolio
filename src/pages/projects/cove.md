@@ -11,6 +11,7 @@ tags:
   - swiftui
   - jellyfin
 description: A native iOS and iPad client for your own Jellyfin media server
+status: in-development
 ---
 
 Cove plays the films and shows on your own Jellyfin server, on your own iPhone and iPad. No account, no subscription, and nothing in between you and your media.

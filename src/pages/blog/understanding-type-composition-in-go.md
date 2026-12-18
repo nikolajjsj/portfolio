@@ -15,7 +15,7 @@ time: 6
 
 # Understanding Type Composition in Go: A Comprehensive Guide
 
-During the development of my recent Go project [Feedify](https://app.feedify.app), I encountered challenges with type composition that required a deeper understanding of Go's approach to code reuse. This article explores the insights I gained, expanding on an excellent answer that helped me tremendously in sorting out these issues.
+During the development of my recent Go project Feedify, I encountered challenges with type composition that required a deeper understanding of Go's approach to code reuse. This article explores the insights I gained, expanding on an excellent answer that helped me tremendously in sorting out these issues.
 
 ## Two Approaches to Type Composition in Go
 

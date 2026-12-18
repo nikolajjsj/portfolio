@@ -12,6 +12,7 @@ tags:
 description: Computer programming for the ambitious learner
 link: https://codelabby.com
 liveUrl: https://codelabby.com
+status: released
 ---
 
 Computer programming for the ambitious learner

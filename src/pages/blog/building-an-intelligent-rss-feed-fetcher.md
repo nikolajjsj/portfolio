@@ -396,4 +396,4 @@ What optimization challenges have you faced when building polling systems? Let m
 
 ---
 
-If you enjoyed this article, check out my RSS reader app at [feedify.app](https://feedify.app) where I've implemented these techniques and many more to create a lightning-fast RSS reading experience.
+I originally implemented these techniques in Feedify, my RSS reader app (since discontinued), to create a lightning-fast RSS reading experience.

@@ -22,6 +22,7 @@ export const projects = (await getCollection("projects"))
     tags: entry.data.tags,
     githubUrl: entry.data.githubUrl,
     liveUrl: entry.data.liveUrl,
+    status: entry.data.status,
     featured: entry.data.featured,
     datetime: entry.data.datetime,
     slug: entry.data.url ?? `/projects/${entry.data.slug}`,

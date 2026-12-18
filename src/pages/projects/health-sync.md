@@ -11,6 +11,7 @@ tags:
   - swiftui
   - healthkit
 description: Syncs Fitbit data into Apple Health, with the timestamps right
+status: in-development
 ---
 
 Health Sync brings everything a Fitbit records into Apple Health, and takes care over the parts that are easy to get quietly wrong.
